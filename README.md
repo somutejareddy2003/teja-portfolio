@@ -25,7 +25,7 @@ A modern and responsive personal portfolio website built using React.js and Vite
 
 ## Live Demo
 
-Add your deployed Netlify link here.
+(https://teja-somuportfolio.netlify.app/)
 
 Example:
 
